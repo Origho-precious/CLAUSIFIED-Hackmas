@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:01,250
+Frame 37.
+
+2
+00:00:01,250 --> 00:00:03,730
+An email flashed for 42 milliseconds.
+
+3
+00:00:03,730 --> 00:00:05,330
+CLAUSIFIED caught it.
+
+4
+00:00:05,330 --> 00:00:06,500
+Now I save a rule.
+
+5
+00:00:06,500 --> 00:00:08,000
+Hide “Preview environment”
+
+6
+00:00:08,000 --> 00:00:09,500
+from clients and the public.
+
+7
+00:00:09,500 --> 00:00:11,470
+Even after a reload, it remembers.
+
+8
+00:00:11,470 --> 00:00:13,860
+I open a recording from Box.
+
+9
+00:00:13,860 --> 00:00:16,000
+My Fly Sprite scans the screen,
+
+10
+00:00:16,000 --> 00:00:18,000
+and Deepgram transcribes the audio.
+
+11
+00:00:18,000 --> 00:00:20,330
+In the public cut, that phrase is hidden.
+
+12
+00:00:20,330 --> 00:00:22,900
+Switch to Internal, and there it is.
+
+13
+00:00:22,900 --> 00:00:25,330
+It found a spoken project name, too.
+
+14
+00:00:25,330 --> 00:00:27,330
+The project is called Snowfall.
+
+15
+00:00:27,330 --> 00:00:28,160
+The project…
+
+16
+00:00:28,160 --> 00:00:29,330
+[Project name muted]
+
+17
+00:00:29,330 --> 00:00:30,620
+Before I download,
+
+18
+00:00:30,620 --> 00:00:33,400
+CLAUSIFIED checks every masked frame
+and the mute.
+
+19
+00:00:33,400 --> 00:00:35,900
+I still check it twice.

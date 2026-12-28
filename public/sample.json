@@ -1,0 +1,38 @@
+{
+  "name": "Product walkthrough.mp4",
+  "duration": 20,
+  "width": 1440,
+  "height": 810,
+  "findings": [
+    {
+      "kind": "API key",
+      "start": 0,
+      "end": 6.5,
+      "box": [394, 390, 481, 50]
+    },
+    {
+      "kind": "Email address",
+      "start": 6.5,
+      "end": 9.5,
+      "box": [360, 390, 328, 50]
+    },
+    {
+      "kind": "Spoken project name",
+      "start": 9.5,
+      "end": 13.5
+    },
+    {
+      "kind": "Revenue figure",
+      "start": 13.5,
+      "end": 16.3,
+      "box": [394, 390, 192, 50]
+    },
+    {
+      "kind": "Phone number",
+      "start": 16.3,
+      "end": 20,
+      "box": [360, 390, 277, 50]
+    }
+  ],
+  "audio": true
+}

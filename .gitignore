@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+dist/
+.data/
+__pycache__/
+.env*
+.DS_Store
+.ruff_cache/
+.tools/
+
+deploy/demo/site/

@@ -1,0 +1,7 @@
+node_modules
+dist
+.venv
+.ruff_cache
+package-lock.json
+
+deploy/demo/site

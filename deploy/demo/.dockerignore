@@ -1,0 +1,6 @@
+*
+!nginx.conf
+!site/
+!site/index.html
+!site/assets/
+!site/assets/*

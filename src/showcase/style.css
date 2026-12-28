@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "./*.tsx";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --color-coral: #ff8276;
+  --color-mint: #80ebca;
+}
+@layer base {
+  body {
+    @apply bg-[#101012] text-zinc-50 antialiased;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-sky-300;
+  }
+}
+@layer components {
+  .wrap {
+    @apply mx-auto w-[min(93%,1220px)];
+  }
+  .view {
+    @apply flex items-center gap-1.5 rounded-md px-2.5 py-2 text-[13px] font-semibold text-zinc-400 hover:text-white aria-pressed:bg-white/10 aria-pressed:text-white;
+  }
+}

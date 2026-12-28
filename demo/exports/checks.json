@@ -1,0 +1,28 @@
+{
+  "pin": {
+    "maskedFrames": 144,
+    "masks": 1,
+    "mutes": 0,
+    "sha256": "2598c39302423ec63408bf0d00158c51cc535bd69ea3fe2794c329dfcc066598",
+    "movingMasks": 1,
+    "motionSamples": 144
+  },
+  "email": {
+    "maskedFrames": 6,
+    "masks": 1,
+    "mutes": 0,
+    "sha256": "571035589b161881d35083984402880e4496ec13229c61db3b88d0908cf05a75"
+  },
+  "walkthrough": {
+    "maskedFrames": 200,
+    "masks": 5,
+    "mutes": 1,
+    "sha256": "278dc798fccc19e1c5b7418403790ec77a2889bc6b177c8bf4f0e7ed563a3bc5"
+  },
+  "internal": {
+    "maskedFrames": 72,
+    "masks": 1,
+    "mutes": 1,
+    "sha256": "3be88a0e40a9834d426d5fdc429c6f41602c4337e27cb02b690f9c6ecf590077"
+  }
+}

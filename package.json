@@ -1,0 +1,45 @@
+{
+  "name": "clausified",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": ".venv/bin/uvicorn server.app:app --host 127.0.0.1 --port 8137",
+    "test": ".venv/bin/python -m unittest discover -s tests && node --test tests/*.test.mjs",
+    "format": "prettier --write . && .venv/bin/ruff format server scripts tests",
+    "format:check": "prettier --check . && .venv/bin/ruff format --check server scripts tests",
+    "lint": "eslint . --max-warnings=0 && .venv/bin/ruff check server scripts tests",
+    "check": "npm run format:check && npm run lint && npm run build && npm test",
+    "demo:verify": ".venv/bin/python -m scripts.verify_tracking",
+    "deploy:sprite": "npm run check && .venv/bin/python scripts/deploy.py",
+    "build:demo": "tsc --noEmit && vite build --config vite.showcase.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@prettier/plugin-xml": "^3.4.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6"
+  }
+}
