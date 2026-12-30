@@ -14,7 +14,17 @@ I built CLAUSIFIED for Fly.io Hack-mas. It’s a personal video redaction agent 
 4. Open **Export checks**. The Public cut of the Box recording has five masks covering 200 frames. The Internal cut has one covering 72 frames. Both mute the project name. The checks verify the requested edits. Watch for anything the scan missed.
 5. Try **Moving PIN** to see one selection follow a moving card, or **API key** to compare the hidden key with the readable region.
 
-The walkthrough uses captures of the working studio with processing waits shortened. The public site only plays fictional recordings and their exports. It has no access to uploads, connected accounts or the private studio API.
+The walkthrough uses captures of the working studio with processing waits shortened. The examples play fictional recordings and their exports. The public site has no access to connected accounts or the private studio API.
+
+## Try your own video
+
+Open the [browser editor](https://clausified-demo.fly.dev/#try) in a browser with WebCodecs. Choose or drop a browser-playable MP4, MOV or WebM up to 60 seconds, 64 MiB and 1080p. H.264 MP4 works best.
+
+1. Optionally enter a phrase, then choose **Scan video**. The English text scanner also looks for emails, credentials, amounts and phone numbers. It samples twice a second and can miss brief or moving details.
+2. Select a match to jump to its first appearance. Compare **Original** and **Masked**, remove unwanted masks or drag on the video to add one. Masks cover fixed areas for the whole clip. Rescanning replaces suggestions and keeps manual masks.
+3. Choose **Export silent video**. Review the rendered copy before downloading. The editor creates an MP4 or WebM with no audio track. For speech scanning, audience rules and tracking, run the private studio.
+
+The browser loads Tesseract.js, its English model and Mediabunny from the static site. It processes the file in the tab. Removing the video releases the preview and export URLs. The static server accepts only GET and HEAD requests.
 
 ## Verify the demo independently
 
