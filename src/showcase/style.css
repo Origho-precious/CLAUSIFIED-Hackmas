@@ -25,3 +25,9 @@
     @apply flex items-center gap-1.5 rounded-md px-2.5 py-2 text-[13px] font-semibold text-zinc-400 hover:text-white aria-pressed:bg-white/10 aria-pressed:text-white;
   }
 }
+
+@layer components {
+  .primary {
+    @apply bg-coral inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold text-[#200e0c] transition hover:bg-[#ff9e94] disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}
